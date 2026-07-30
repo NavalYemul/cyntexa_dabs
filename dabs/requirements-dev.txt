@@ -1,0 +1,22 @@
+# Testing dependencies for DABs project
+
+# Core testing framework
+pytest>=7.4.0
+pytest-timeout>=2.1.0
+pytest-cov>=4.1.0
+
+# Databricks SDK and Connect
+databricks-sdk>=0.20.0
+databricks-connect>=14.0.0
+
+# Configuration and utilities
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Code quality
+ruff>=0.1.0
+mypy>=1.5.0
+
+# Optional: for advanced testing
+pytest-xdist>=3.3.0  # parallel test execution
+pytest-mock>=3.11.0  # mocking utilities
